@@ -34,6 +34,11 @@ def merge_files(a: str, b: str, result: str):
 # m2 = [2, 7, 8, 9, 10]
 # #           ^
 
+
+//some shanges//
+
+
+
 # res = [1, 2, 3, 7]
 
 merge_files("homework/input1.txt",
